@@ -17,7 +17,7 @@
     "chart.js": "4.6.2",
     "sortablejs": "1.15.7",
     "sweetalert2": "11.26.26",
-    "tailwindcss": "4.3.4"
+    "tailwindcss": "4.3.5"
   },
   "overrides": {
     "postcss-selector-parser": "6.1.5"
